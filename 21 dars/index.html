@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <h1 class="header__title">Students</h1>
+        <button class="header__btn btn" onclick="boxOpen()">Studend Add</button>
+      </header>
+
+      <div class="cards">
+        <form class="box">
+          <input type="text" placeholder="Name" />
+          <input type="email" placeholder="Email" required />
+          <input type="number" placeholder="Phone" />
+          <input type="text" placeholder="Username" />
+          <button class="btn">click me</button>
+        </form>
+      </div>
+
+      <table border="1">
+        <tr>
+          <th>Student Name</th>
+          <th>Student Email</th>
+          <th>Student Phone</th>
+          <th>Student Username</th>
+          <th>Action</th>
+        </tr>
+
+        <!-- <tr class="table__tr">
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr> -->
+      </table>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

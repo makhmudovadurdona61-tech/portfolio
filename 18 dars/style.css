@@ -1,0 +1,19 @@
+.wrapper {
+  border: 3px solid red ;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.wrapper > div {
+  width: 400px;
+  border: 1px solid red ;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.wrapper > div:hover {
+  background-color: gray;
+}

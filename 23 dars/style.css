@@ -1,0 +1,32 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+
+.box {
+  width: 300px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid red;
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  font-size: 25px;
+  box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+};
+
+h1,
+span{
+  font-family: Bitcount Prop;
+  https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&display=swap
+}

@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color:rgb(42, 42, 59);
+}
+
+button {
+  border: none;
+}
+
+.tasbex {
+  width: 200px;
+  height: 250px;
+  background-color: black;
+  border-radius: 200px;
+  position: relative;
+}
+
+.tasbex__title {
+  width: 100px;
+  height: 40px;
+  background-color: grey;
+  font-size: 35px;
+  position: absolute;
+  right: 50px;
+  top: 20px;
+  text-align: end;
+  border-radius: 8px;
+}
+
+.tasbex__reset {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+  top: 90px;
+  right: 20px;
+  cursor: pointer;
+}
+
+.tasbex__add {
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 10px;
+  left: 50px;
+};
